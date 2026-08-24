@@ -267,7 +267,7 @@ pedidos-a-processar
 
 A fila SQS está configurada como trigger da função Lambda e encontra-se com status `Enabled`.
 
-![SQS Lambda Trigger](docs/sqs-lambda-trigger.png)
+![SQS Lambda Trigger](docs/sqs-trigger-lambda.png)
 
 ---
 
@@ -281,7 +281,7 @@ O CloudWatch registra:
 Pedido recebido: {"produto": "Teclado", "quantidade": 2}
 ```
 
-![CloudWatch](docs/cloudwatch.png)
+![CloudWatch](docs/cloud_watch.png)
 
 ## Resultado
 

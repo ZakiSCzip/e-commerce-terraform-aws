@@ -1,0 +1,38 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Arquivos de variáveis que podem conter segredos
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Planos do Terraform
+*.plan
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos de teste/saída
+console.txt
+console2.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# ZIP gerado para Lambda
+lambda/*.zip
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
